@@ -2,7 +2,7 @@
 
 A single index for repositories created before **January 1, 2024**. Each original repository keeps its code, branches, commit history, issues, and existing URL.
 
-[View active repositories](https://github.com/vinayreddy115?tab=repositories&type=unarchived)
+[View active repositories](https://github.com/search?q=user%3Avinayreddy115+archived%3Afalse&type=repositories)
 
 | Repository | Created (UTC) | Kind |
 | --- | --- | --- |
@@ -29,4 +29,4 @@ A single index for repositories created before **January 1, 2024**. Each origina
 | [vinayreddy115](https://github.com/vinayreddy115/vinayreddy115) | 2021-02-06 | Profile README |
 | [vinayreddy115.github.io](https://github.com/vinayreddy115/vinayreddy115.github.io) | 2021-03-15 | GitHub Pages |
 
-The original repositories are grouped here by their creation dates, regardless of later updates. GitHub's **Unarchived** repository filter shows current work without these archived repositories.
+The original repositories are grouped here by their creation dates, regardless of later updates. The **View active repositories** link uses GitHub search (`user:vinayreddy115 archived:false`) to show current work and this index without the archived repositories. Sign in to see your private repositories.
